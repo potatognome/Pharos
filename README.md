@@ -22,15 +22,11 @@ What should we understand?
 
 # Philosophy
 
-Every meaningful journey begins with uncertainty.
-
-PHAROS embraces uncertainty as the starting point of discovery.
-
-Rather than attempting to eliminate uncertainty prematurely, PHAROS seeks to explore, challenge, illuminate, and refine it.
-
-The objective is not immediate answers.
-
-The objective is better understanding.
+- Every meaningful journey begins with uncertainty.
+- PHAROS embraces uncertainty as the starting point of discovery.
+- Rather than attempting to eliminate uncertainty prematurely, PHAROS seeks to explore, challenge, illuminate, and refine it.
+- The objective is not immediate answers.
+- The objective is better understanding.
 
 ---
 
@@ -51,15 +47,13 @@ PHAROS supports:
 
 # Inputs
 
-```text
-Ideas
-Questions
-Unknowns
-Assumptions
-Problems
-Requirements
-Existing Systems
-```
+- Ideas
+- Questions
+- Unknowns
+- Assumptions
+- Problems
+- Requirements
+- Existing Systems
 
 ---
 
@@ -79,38 +73,30 @@ Proposed KAD Artifacts
 
 # Discovery Workflow
 
-```text
 Uncertainty
     ↓
 
 Question
-
     ↓
 
 Observation
-
     ↓
 
 Exploration
-
     ↓
 
 Review
-
     ↓
 
 Understanding
-
     ↓
 
 Recommendation
-```
 
 ---
 
 # Relationship to Other Systems
 
-```text
 PHAROS
     discovers understanding
 
@@ -122,13 +108,9 @@ Alexandria
 
 Seshat
     stewards the living knowledge corpus
-```
 
 Together they form the:
-
-```text
-Knowledge Evolution Loop (KEL)
-```
+*Knowledge Evolution Loop (KEL)*
 
 ---
 
@@ -145,14 +127,10 @@ Knowledge Evolution Loop (KEL)
 
 # Core Question
 
-```text
 What should we understand?
-```
 
 ---
 
 # Guiding Principle
 
-```text
 Understanding should be actively pursued.
-```
